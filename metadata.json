@@ -1,0 +1,7 @@
+{
+  "name": "Wizz Flights Search",
+  "description": "Native Android client for searching and booking Wizz Air flights with single and multi-stop route filtering, custom dates, extras selection, and secure booking flows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
